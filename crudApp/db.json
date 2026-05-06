@@ -1,0 +1,68 @@
+{
+  "UserData": [
+    {
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 33,
+      "id": "OEHDLR2X-sc"
+    },
+    {
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 33,
+      "id": "4DBaksCo9Ss"
+    },
+    {
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 33,
+      "id": "hqmPThatUko"
+    },
+    {
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 33,
+      "id": "3f2uVMUx1LQ"
+    },
+    {
+      "UserName": "Ding dong",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 23,
+      "id": "rgm4nU8BxvM"
+    },
+    {
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 329,
+      "id": "-QxdbtG8oB4"
+    },
+    {
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 338,
+      "id": "bFPBwZSxCPg"
+    },
+    {
+      "id": "8rxnTjhKcmY",
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 2124
+    },
+    {
+      "id": "6Y5eGkeG_3o",
+      "UserName": "test",
+      "UserEmail": "Test@123.com",
+      "UserMobile": 4567890,
+      "UserAge": 21243565
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
